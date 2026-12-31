@@ -11,4 +11,4 @@ description: Ionic Angular HTTP access to Laravel APIs, including DTOs, intercep
 4. Paginate large lists. Debounce search. Do not log tokens or payloads with PII.
 5. Normalize Laravel pagination envelopes already used by the project.
 
-Evenyx producer APIs use `promoter` in technical identifiers.
+Use the technical identifiers already present in the API contract.

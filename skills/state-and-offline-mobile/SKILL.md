@@ -5,7 +5,7 @@ description: Offline cache, network recovery, and sync queues for Ionic apps. Us
 
 # Offline and Sync
 
-Evenyx valida apps use SQLite, Network, and Preferences. Confirm the local store before adding another.
+Confirm the local store already used by the app, such as SQLite, Network, or Preferences, before adding another.
 
 1. Show offline state. Queue writes only if the product already supports offline work.
 2. Make sync idempotent. Resolve conflicts explicitly.

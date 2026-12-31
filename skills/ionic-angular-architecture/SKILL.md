@@ -5,7 +5,7 @@ description: Ionic Angular feature structure, lean pages, and domain services. U
 
 # Ionic Angular Architecture
 
-Evenyx apps use Ionic 8, Capacitor 8, and Angular 19/20. Match the target app. Prefer the project's current standalone or NgModule style.
+Match the Ionic, Capacitor, and Angular versions already installed. Prefer the project's current standalone or NgModule style.
 
 1. Organize by feature: page, components, services, models.
 2. Keep pages lean. Put rules in services/facades. Do not call HTTP from the page.
@@ -13,4 +13,4 @@ Evenyx apps use Ionic 8, Capacitor 8, and Angular 19/20. Match the target app. P
 4. Cover loading, empty, error, unauthorized, and offline when the screen needs them.
 5. Use OnPush and `trackBy` on long lists.
 
-Producer app and web panel must stay in functional parity. KYC stays in the native app.
+When a feature exists in both the mobile app and its web panel, keep the behavior aligned. Keep native-only flows in the native app.

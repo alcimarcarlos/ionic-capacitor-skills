@@ -2,7 +2,7 @@
 
 Canonical skills live in `skills/<name>/SKILL.md`.
 
-Evenyx mobile apps use Ionic 8, Capacitor 8, and Angular 19/20. Match the target app.
+Match the Ionic, Capacitor, and Angular versions already installed in the target app.
 
 - Feature structure: `ionic-angular-architecture`
 - Laravel HTTP: `api-data-access-laravel-backend`
@@ -10,6 +10,6 @@ Evenyx mobile apps use Ionic 8, Capacitor 8, and Angular 19/20. Match the target
 - Session/KYC/biometrics: `security-and-sensitive-data-mobile`
 - Offline/SQLite: `state-and-offline-mobile`
 
-Keep producer app and `produtor-www` in functional parity. KYC stays native.
+When a feature exists in both the mobile app and its web panel, keep the behavior aligned. Keep native-only flows in the native app.
 
 Validate with existing tests, build, and `npx cap sync` when native deps change.
