@@ -1,65 +1,15 @@
-# Ionic Capacitor Angular Skills Agent Instructions
+# Ionic Capacitor Skills
 
-Use este arquivo como orientação operacional para Cursor, Codex, Claude Code e GitHub Copilot.
+Canonical skills live in `skills/<name>/SKILL.md`.
 
-## Princípios
+Evenyx mobile apps use Ionic 8, Capacitor 8, and Angular 19/20. Match the target app.
 
-- **Minimal Diff Mandate**: Prefira diffs pontuais e contíguos sobre substituições completas de arquivos. Nunca remova ou altere comentários, docstrings ou tipos alheios à tarefa. Preserve o código existente.
-- Use a menor skill aplicável em `skills/<skill-name>/SKILL.md`.
-- Trate `skills/` como fonte canônica; `.cursor/skills/` contém apenas aliases.
-- Leia `reference.md` somente quando a skill pedir ou quando a tarefa exigir detalhe adicional.
-- Inspecione as convenções do projeto alvo antes de criar novos padrões.
-- Prefira linguagem e passos agnósticos de ferramenta.
-- Preserve segurança, validação, testes e performance como critérios explícitos de entrega.
+- Feature structure: `ionic-angular-architecture`
+- Laravel HTTP: `api-data-access-laravel-backend`
+- Native plugins: `capacitor-native-integration`
+- Session/KYC/biometrics: `security-and-sensitive-data-mobile`
+- Offline/SQLite: `state-and-offline-mobile`
 
-## Stack Coberta
+Keep producer app and `produtor-www` in functional parity. KYC stays native.
 
-- Ionic
-- Capacitor
-- Angular
-- TypeScript
-- Laravel API
-
-## Ordem de Decisão
-
-1. Identifique o domínio real da tarefa e as dependências já presentes no projeto alvo.
-2. Escolha a skill principal mais específica.
-3. Use `feature-delivery-orchestrator` como baseline quando houver múltiplas áreas.
-4. Adicione skills complementares só quando houver risco real de segurança, dados, UX, performance ou testes.
-5. Antes de editar, leia arquivos vizinhos e padrões existentes.
-6. Ao finalizar, reporte validações executadas e pendências.
-
-## Qualidade Mínima
-
-- Cubra estados loading, success, empty, error, unauthorized e offline quando aplicável.
-- Isole integrações nativas em serviços/adapters com fallback web.
-- Declare contratos de API e suposições quando o backend não estiver definido.
-- Código deve seguir padrões locais do projeto alvo.
-- Mudanças devem ser pequenas, verificáveis e fáceis de revisar.
-- Não introduza frameworks, bibliotecas ou serviços opcionais só porque uma skill existe.
-
-## Comandos de Validação
-
-Use o menor conjunto que existir no projeto alvo:
-
-- `npm test`
-- `npm run lint`
-- `npm run build`
-- `ionic build`
-- `npx cap sync`
-- `npx cap doctor`
-
-## Compatibilidade por Agente
-
-- Cursor: use `.cursor/rules/skills.mdc` e `.cursor/skills/<skill-name>`.
-- Codex: use `skills/<skill-name>/SKILL.md` ou instale em `$CODEX_HOME/skills`.
-- Claude Code: comece por `CLAUDE.md` e depois pela skill específica.
-- GitHub Copilot: mantenha `.github/copilot-instructions.md` curto e apontando para este arquivo.
-
-## Formato de Resposta Recomendado
-
-1. Objetivo
-2. Arquivos alterados
-3. Decisões de implementação
-4. Testes e validação
-5. Riscos, suposições e pendências
+Validate with existing tests, build, and `npx cap sync` when native deps change.
